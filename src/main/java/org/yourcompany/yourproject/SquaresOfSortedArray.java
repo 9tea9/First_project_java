@@ -1,0 +1,31 @@
+package org.yourcompany.yourproject;
+
+import java.util.Arrays;
+
+class SquaresOfSortedArray {
+    public int[] sortedSquares(int[] nums) {
+        int n = nums.length;
+        int[] result = new int[n];
+        //int left = 0, right = n - 1;
+       // int index = n - 1;
+        //int i = 0;
+      for (int num : nums){
+            result[n-1] = num * num;
+            n--;
+        }
+        Arrays.sort(result);
+
+
+/*        while (left <= right) {
+            if (Math.abs(nums[left]) > Math.abs(nums[right])) {
+                result[index--] = nums[left] * nums[left];
+                left++;
+            } else {
+                result[index--] = nums[right] * nums[right];
+                right--;
+            }
+        }
+ */       return result;
+        
+    }
+}
